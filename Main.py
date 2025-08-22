@@ -1,0 +1,6 @@
+#%%
+import WrongMaterialDetector
+
+WrongMaterialDetector.showGUI()
+
+# %%
